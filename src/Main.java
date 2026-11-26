@@ -56,7 +56,9 @@ public class Main
 		JPanel contentPanel = new JPanel(new GridBagLayout());
 		GridBagConstraints constraints = new GridBagConstraints();
 		constraints.insets = new Insets(5, 5, 5, 5);
-		constraints.gridx = 0; constraints.gridy = 0; constraints.anchor = GridBagConstraints.WEST;
+		constraints.gridx = 0;
+		constraints.gridy = 0;
+		constraints.anchor = GridBagConstraints.WEST;
 
 		JTextField inputField = new JTextField(10);
 		String[] options = {"Celsius -> Fahrenheit", "USD -> UAH", "EUR -> UAH"};
@@ -153,29 +155,46 @@ public class Main
 		btnPanel.add(clearButton);
 
 		int y = 0;
-		gbc.gridx = 0; gbc.gridy = y; formPanel.add(new JLabel("Full Name:"), gbc);
-		gbc.gridx = 1; formPanel.add(nameField, gbc);
+		gbc.gridx = 0;
+		gbc.gridy = y;
+		formPanel.add(new JLabel("Full Name:"), gbc);
+		gbc.gridx = 1;
+		formPanel.add(nameField, gbc);
 
 		y++;
-		gbc.gridx = 0; gbc.gridy = y; formPanel.add(new JLabel("Email:"), gbc);
-		gbc.gridx = 1; formPanel.add(emailField, gbc);
+		gbc.gridx = 0;
+		gbc.gridy = y;
+		formPanel.add(new JLabel("Email:"), gbc);
+		gbc.gridx = 1;
+		formPanel.add(emailField, gbc);
 
 		y++;
-		gbc.gridx = 0; gbc.gridy = y; formPanel.add(new JLabel("Account Type:"), gbc);
-		gbc.gridx = 1; formPanel.add(radioPanel, gbc);
+		gbc.gridx = 0;
+		gbc.gridy = y;
+		formPanel.add(new JLabel("Account Type:"), gbc);
+		gbc.gridx = 1;
+		formPanel.add(radioPanel, gbc);
 
 		y++;
-		gbc.gridx = 0; gbc.gridy = y; formPanel.add(new JLabel("Options:"), gbc);
-		gbc.gridx = 1; formPanel.add(checkPanel, gbc);
+		gbc.gridx = 0;
+		gbc.gridy = y;
+		formPanel.add(new JLabel("Options:"), gbc);
+		gbc.gridx = 1;
+		formPanel.add(checkPanel, gbc);
 
 		y++;
-		gbc.gridx = 0; gbc.gridy = y; gbc.anchor = GridBagConstraints.NORTHWEST;
+		gbc.gridx = 0;
+		gbc.gridy = y;
+		gbc.anchor = GridBagConstraints.NORTHWEST;
 		formPanel.add(new JLabel("Comment:"), gbc);
-		gbc.gridx = 1; gbc.anchor = GridBagConstraints.WEST;
+		gbc.gridx = 1;
+		gbc.anchor = GridBagConstraints.WEST;
 		formPanel.add(scrollPane, gbc);
 
 		y++;
-		gbc.gridx = 1; gbc.gridy = y; formPanel.add(btnPanel, gbc);
+		gbc.gridx = 1;
+		gbc.gridy = y;
+		formPanel.add(btnPanel, gbc);
 
 		panel.add(new JScrollPane(formPanel), BorderLayout.CENTER);
 
